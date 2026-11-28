@@ -1,0 +1,480 @@
+{
+  "schema_version": 1,
+  "data": "synthetic",
+  "layout": {
+    "aisles": 8,
+    "bays": 12,
+    "aisle_spacing": 3.0,
+    "bay_spacing": 2.0
+  },
+  "configs": [
+    {
+      "seed": 42,
+      "orders": 240,
+      "horizon": 7200.0,
+      "workers": 4,
+      "capacity": 18,
+      "max_batch": 3,
+      "candidate_pool": 10,
+      "scenario": "normal"
+    },
+    {
+      "seed": 43,
+      "orders": 240,
+      "horizon": 7200.0,
+      "workers": 4,
+      "capacity": 18,
+      "max_batch": 3,
+      "candidate_pool": 10,
+      "scenario": "normal"
+    },
+    {
+      "seed": 44,
+      "orders": 240,
+      "horizon": 7200.0,
+      "workers": 4,
+      "capacity": 18,
+      "max_batch": 3,
+      "candidate_pool": 10,
+      "scenario": "normal"
+    },
+    {
+      "seed": 45,
+      "orders": 240,
+      "horizon": 7200.0,
+      "workers": 4,
+      "capacity": 18,
+      "max_batch": 3,
+      "candidate_pool": 10,
+      "scenario": "normal"
+    },
+    {
+      "seed": 46,
+      "orders": 240,
+      "horizon": 7200.0,
+      "workers": 4,
+      "capacity": 18,
+      "max_batch": 3,
+      "candidate_pool": 10,
+      "scenario": "normal"
+    },
+    {
+      "seed": 47,
+      "orders": 240,
+      "horizon": 7200.0,
+      "workers": 4,
+      "capacity": 18,
+      "max_batch": 3,
+      "candidate_pool": 10,
+      "scenario": "normal"
+    },
+    {
+      "seed": 48,
+      "orders": 240,
+      "horizon": 7200.0,
+      "workers": 4,
+      "capacity": 18,
+      "max_batch": 3,
+      "candidate_pool": 10,
+      "scenario": "normal"
+    },
+    {
+      "seed": 49,
+      "orders": 240,
+      "horizon": 7200.0,
+      "workers": 4,
+      "capacity": 18,
+      "max_batch": 3,
+      "candidate_pool": 10,
+      "scenario": "normal"
+    },
+    {
+      "seed": 50,
+      "orders": 240,
+      "horizon": 7200.0,
+      "workers": 4,
+      "capacity": 18,
+      "max_batch": 3,
+      "candidate_pool": 10,
+      "scenario": "normal"
+    },
+    {
+      "seed": 51,
+      "orders": 240,
+      "horizon": 7200.0,
+      "workers": 4,
+      "capacity": 18,
+      "max_batch": 3,
+      "candidate_pool": 10,
+      "scenario": "normal"
+    },
+    {
+      "seed": 42,
+      "orders": 240,
+      "horizon": 7200.0,
+      "workers": 4,
+      "capacity": 18,
+      "max_batch": 3,
+      "candidate_pool": 10,
+      "scenario": "peak"
+    },
+    {
+      "seed": 43,
+      "orders": 240,
+      "horizon": 7200.0,
+      "workers": 4,
+      "capacity": 18,
+      "max_batch": 3,
+      "candidate_pool": 10,
+      "scenario": "peak"
+    },
+    {
+      "seed": 44,
+      "orders": 240,
+      "horizon": 7200.0,
+      "workers": 4,
+      "capacity": 18,
+      "max_batch": 3,
+      "candidate_pool": 10,
+      "scenario": "peak"
+    },
+    {
+      "seed": 45,
+      "orders": 240,
+      "horizon": 7200.0,
+      "workers": 4,
+      "capacity": 18,
+      "max_batch": 3,
+      "candidate_pool": 10,
+      "scenario": "peak"
+    },
+    {
+      "seed": 46,
+      "orders": 240,
+      "horizon": 7200.0,
+      "workers": 4,
+      "capacity": 18,
+      "max_batch": 3,
+      "candidate_pool": 10,
+      "scenario": "peak"
+    },
+    {
+      "seed": 47,
+      "orders": 240,
+      "horizon": 7200.0,
+      "workers": 4,
+      "capacity": 18,
+      "max_batch": 3,
+      "candidate_pool": 10,
+      "scenario": "peak"
+    },
+    {
+      "seed": 48,
+      "orders": 240,
+      "horizon": 7200.0,
+      "workers": 4,
+      "capacity": 18,
+      "max_batch": 3,
+      "candidate_pool": 10,
+      "scenario": "peak"
+    },
+    {
+      "seed": 49,
+      "orders": 240,
+      "horizon": 7200.0,
+      "workers": 4,
+      "capacity": 18,
+      "max_batch": 3,
+      "candidate_pool": 10,
+      "scenario": "peak"
+    },
+    {
+      "seed": 50,
+      "orders": 240,
+      "horizon": 7200.0,
+      "workers": 4,
+      "capacity": 18,
+      "max_batch": 3,
+      "candidate_pool": 10,
+      "scenario": "peak"
+    },
+    {
+      "seed": 51,
+      "orders": 240,
+      "horizon": 7200.0,
+      "workers": 4,
+      "capacity": 18,
+      "max_batch": 3,
+      "candidate_pool": 10,
+      "scenario": "peak"
+    },
+    {
+      "seed": 42,
+      "orders": 240,
+      "horizon": 7200.0,
+      "workers": 4,
+      "capacity": 18,
+      "max_batch": 3,
+      "candidate_pool": 10,
+      "scenario": "shift"
+    },
+    {
+      "seed": 43,
+      "orders": 240,
+      "horizon": 7200.0,
+      "workers": 4,
+      "capacity": 18,
+      "max_batch": 3,
+      "candidate_pool": 10,
+      "scenario": "shift"
+    },
+    {
+      "seed": 44,
+      "orders": 240,
+      "horizon": 7200.0,
+      "workers": 4,
+      "capacity": 18,
+      "max_batch": 3,
+      "candidate_pool": 10,
+      "scenario": "shift"
+    },
+    {
+      "seed": 45,
+      "orders": 240,
+      "horizon": 7200.0,
+      "workers": 4,
+      "capacity": 18,
+      "max_batch": 3,
+      "candidate_pool": 10,
+      "scenario": "shift"
+    },
+    {
+      "seed": 46,
+      "orders": 240,
+      "horizon": 7200.0,
+      "workers": 4,
+      "capacity": 18,
+      "max_batch": 3,
+      "candidate_pool": 10,
+      "scenario": "shift"
+    },
+    {
+      "seed": 47,
+      "orders": 240,
+      "horizon": 7200.0,
+      "workers": 4,
+      "capacity": 18,
+      "max_batch": 3,
+      "candidate_pool": 10,
+      "scenario": "shift"
+    },
+    {
+      "seed": 48,
+      "orders": 240,
+      "horizon": 7200.0,
+      "workers": 4,
+      "capacity": 18,
+      "max_batch": 3,
+      "candidate_pool": 10,
+      "scenario": "shift"
+    },
+    {
+      "seed": 49,
+      "orders": 240,
+      "horizon": 7200.0,
+      "workers": 4,
+      "capacity": 18,
+      "max_batch": 3,
+      "candidate_pool": 10,
+      "scenario": "shift"
+    },
+    {
+      "seed": 50,
+      "orders": 240,
+      "horizon": 7200.0,
+      "workers": 4,
+      "capacity": 18,
+      "max_batch": 3,
+      "candidate_pool": 10,
+      "scenario": "shift"
+    },
+    {
+      "seed": 51,
+      "orders": 240,
+      "horizon": 7200.0,
+      "workers": 4,
+      "capacity": 18,
+      "max_batch": 3,
+      "candidate_pool": 10,
+      "scenario": "shift"
+    },
+    {
+      "seed": 42,
+      "orders": 240,
+      "horizon": 7200.0,
+      "workers": 4,
+      "capacity": 18,
+      "max_batch": 3,
+      "candidate_pool": 10,
+      "scenario": "slow"
+    },
+    {
+      "seed": 43,
+      "orders": 240,
+      "horizon": 7200.0,
+      "workers": 4,
+      "capacity": 18,
+      "max_batch": 3,
+      "candidate_pool": 10,
+      "scenario": "slow"
+    },
+    {
+      "seed": 44,
+      "orders": 240,
+      "horizon": 7200.0,
+      "workers": 4,
+      "capacity": 18,
+      "max_batch": 3,
+      "candidate_pool": 10,
+      "scenario": "slow"
+    },
+    {
+      "seed": 45,
+      "orders": 240,
+      "horizon": 7200.0,
+      "workers": 4,
+      "capacity": 18,
+      "max_batch": 3,
+      "candidate_pool": 10,
+      "scenario": "slow"
+    },
+    {
+      "seed": 46,
+      "orders": 240,
+      "horizon": 7200.0,
+      "workers": 4,
+      "capacity": 18,
+      "max_batch": 3,
+      "candidate_pool": 10,
+      "scenario": "slow"
+    },
+    {
+      "seed": 47,
+      "orders": 240,
+      "horizon": 7200.0,
+      "workers": 4,
+      "capacity": 18,
+      "max_batch": 3,
+      "candidate_pool": 10,
+      "scenario": "slow"
+    },
+    {
+      "seed": 48,
+      "orders": 240,
+      "horizon": 7200.0,
+      "workers": 4,
+      "capacity": 18,
+      "max_batch": 3,
+      "candidate_pool": 10,
+      "scenario": "slow"
+    },
+    {
+      "seed": 49,
+      "orders": 240,
+      "horizon": 7200.0,
+      "workers": 4,
+      "capacity": 18,
+      "max_batch": 3,
+      "candidate_pool": 10,
+      "scenario": "slow"
+    },
+    {
+      "seed": 50,
+      "orders": 240,
+      "horizon": 7200.0,
+      "workers": 4,
+      "capacity": 18,
+      "max_batch": 3,
+      "candidate_pool": 10,
+      "scenario": "slow"
+    },
+    {
+      "seed": 51,
+      "orders": 240,
+      "horizon": 7200.0,
+      "workers": 4,
+      "capacity": 18,
+      "max_batch": 3,
+      "candidate_pool": 10,
+      "scenario": "slow"
+    }
+  ],
+  "model": {
+    "train_seeds": [
+      1000,
+      1029
+    ],
+    "validation_seeds": [
+      1030,
+      1039
+    ],
+    "test_seeds": [
+      1040,
+      1049
+    ],
+    "train_rows": 2759,
+    "test_rows": 900,
+    "selected_max_leaf_nodes": 15,
+    "scores": {
+      "physics": {
+        "test_mae_s": 20.702213782064874
+      },
+      "ridge": {
+        "test_mae_s": 5.798629951177455
+      },
+      "learned": {
+        "test_mae_s": 5.158558694311694
+      }
+    }
+  },
+  "static_wave": {
+    "batches": [
+      [
+        9
+      ],
+      [
+        0,
+        3,
+        5
+      ],
+      [
+        1,
+        4,
+        7
+      ],
+      [
+        2,
+        6,
+        8
+      ]
+    ],
+    "distance_m": 388.0,
+    "candidate_subsets": 175,
+    "mip_gap": 0.0,
+    "greedy_distance_m": 472.0,
+    "greedy_gap_pct": 21.649484536082465
+  },
+  "python": "3.9.6",
+  "versions": {
+    "numpy": "2.0.2",
+    "pandas": "2.3.3",
+    "scipy": "1.13.1",
+    "scikit-learn": "1.6.1",
+    "matplotlib": "3.9.4"
+  },
+  "bootstrap": {
+    "resamples": 2000,
+    "seed": 2026,
+    "unit": "simulation shift seed"
+  }
+}
